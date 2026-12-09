@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Demo Shop - Products</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav>
+  <a href="products.html">Products</a>
+  <a href="cart.html" data-testid="nav-cart">Cart (<span id="cart-count" data-testid="cart-count">0</span>)</a>
+  <a href="#" onclick="logout()" data-testid="logout">Logout</a>
+</nav>
+<h2>Products</h2>
+<input id="search" data-testid="search" placeholder="Search products" oninput="renderProducts()">
+<div id="product-list"></div>
+<script src="app.js"></script>
+<script>requireLogin(); renderProducts(); updateBadge();</script>
+</body></html>

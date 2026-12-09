@@ -1,0 +1,9 @@
+body{font-family:Arial,sans-serif;max-width:720px;margin:30px auto;padding:0 16px;color:#222}
+nav{display:flex;gap:16px;border-bottom:1px solid #ccc;padding-bottom:8px;margin-bottom:20px}
+input,button{padding:8px;margin:4px 0}
+label{display:block;margin-top:8px}
+.error{color:#b00020;margin-top:8px}
+.ok{color:#0a7d2c}
+.card{border:1px solid #ddd;padding:10px;margin:8px 0;display:flex;justify-content:space-between;align-items:center}
+table{width:100%;border-collapse:collapse}
+td,th{border-bottom:1px solid #eee;padding:6px;text-align:left}

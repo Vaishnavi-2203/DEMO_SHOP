@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Demo Shop - Checkout</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav>
+  <a href="products.html">Products</a>
+  <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+  <a href="#" onclick="logout()" data-testid="logout">Logout</a>
+</nav>
+<h2>Checkout</h2>
+<form id="checkout-form" onsubmit="placeOrder(event)" novalidate>
+  <label for="name">Full name</label><input id="name" data-testid="name">
+  <label for="email">Email</label><input id="email" data-testid="email">
+  <label for="address">Address</label><input id="address" data-testid="address">
+  <div id="checkout-errors" data-testid="checkout-errors"></div>
+  <button type="submit" data-testid="place-order">Place order</button>
+</form>
+<div id="confirmation" data-testid="confirmation" hidden>
+  <h3 class="ok">Order placed!</h3>
+  <p>Order ID: <span id="order-id" data-testid="order-id"></span></p>
+  <a href="products.html">Continue shopping</a>
+</div>
+<script src="app.js"></script>
+<script>requireLogin(); updateBadge();</script>
+</body></html>

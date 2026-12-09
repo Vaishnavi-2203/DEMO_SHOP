@@ -1,0 +1,11 @@
+TC ID,Title,Preconditions,Steps,Expected Result
+TC001,Valid login,User is on login page,"1. Enter username demo; 2. Enter password Passw0rd!; 3. Click Login",Products page is shown
+TC002,Invalid login,User is on login page,"1. Enter username demo; 2. Enter password wrong; 3. Click Login",Error 'Invalid username or password' is shown
+TC003,Search product,Logged in on Products page,"1. Type 'lap' in search",Only Laptop is listed
+TC004,Search no match,Logged in on Products page,"1. Type 'zzz' in search",'No products found' is shown
+TC005,Add to cart,Logged in on Products page,"1. Click Add to cart on Laptop; 2. Click Add to cart on Laptop again",Cart count shows 2
+TC006,Cart total,Cart has 1 Laptop and 1 Mouse,"1. Open Cart",Total is 825
+TC007,Remove item,Cart has 1 Mouse,"1. Open Cart; 2. Click Remove",'Your cart is empty' is shown and Checkout is disabled
+TC008,Checkout validation,Cart has 1 Keyboard,"1. Open Checkout; 2. Click Place order with empty fields",Name Email and Address errors are shown
+TC009,Place order,Cart has 1 Keyboard,"1. Open Checkout; 2. Enter name Jane; 3. Enter email jane@x.com; 4. Enter address 12 Main Street; 5. Click Place order",'Order placed!' with an ORD-#### id is shown
+TC010,Auth guard,User is logged out,"1. Open cart.html directly",User is redirected to Login

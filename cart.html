@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Demo Shop - Cart</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav>
+  <a href="products.html">Products</a>
+  <a href="cart.html">Cart (<span id="cart-count" data-testid="cart-count">0</span>)</a>
+  <a href="#" onclick="logout()" data-testid="logout">Logout</a>
+</nav>
+<h2>Your Cart</h2>
+<p id="cart-empty" data-testid="cart-empty" hidden>Your cart is empty</p>
+<table><thead><tr><th>Item</th><th>Price</th><th>Qty</th><th></th></tr></thead><tbody id="cart-body"></tbody></table>
+<p>Total: $<span id="cart-total" data-testid="cart-total">0</span></p>
+<button id="checkout-btn" data-testid="checkout-btn" onclick="location.href='checkout.html'">Checkout</button>
+<script src="app.js"></script>
+<script>requireLogin(); renderCart(); updateBadge();</script>
+</body></html>

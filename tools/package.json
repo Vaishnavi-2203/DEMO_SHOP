@@ -1,0 +1,4 @@
+{
+  "$comment": "Declares the module type for the toolkit itself, so these helpers run cleanly when tools/ is copied into a workspace whose own package.json does not say \"type\": \"module\". Without it Node reparses every helper and warns on stderr (533 bytes per invocation) — harmless, but it is noise in front of an agent that reads tool output.",
+  "type": "module"
+}

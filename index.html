@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Demo Shop - Login</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Demo Shop</h1>
+<h2>Login</h2>
+<form id="login-form" onsubmit="login(event)">
+  <label for="username">Username</label>
+  <input id="username" data-testid="username" autocomplete="off">
+  <label for="password">Password</label>
+  <input id="password" type="password" data-testid="password">
+  <div><button type="submit" data-testid="login-btn">Login</button></div>
+  <div id="login-error" class="error" data-testid="login-error"></div>
+</form>
+<p><small>Test user: demo / Passw0rd!</small></p>
+<script src="app.js"></script>
+</body></html>
