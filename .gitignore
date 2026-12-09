@@ -1,0 +1,7 @@
+# AI Lens: local knowledge-base clone and script-gen reuse index
+demo-shop-kb/
+.index/
+
+# local env files
+.env
+*.env
