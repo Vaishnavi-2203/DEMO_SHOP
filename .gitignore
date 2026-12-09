@@ -5,3 +5,9 @@ demo-shop-kb/
 # local env files
 .env
 *.env
+
+# Playwright MCP snapshots and logs (contain the app URL)
+.playwright-mcp/
+
+# stray run output
+verdicts.jsonl

@@ -5,7 +5,7 @@
 cd demo-shop
 python -m http.server 8080
 ```
-(or `npx serve -l 8080 .`). Open http://localhost:8080. Login: `demo` / `Passw0rd!`.
+(or `npx serve -l 8080 .`). Open http://localhost:8080. Login credentials live in your local `.env` (`DEMO_USER`, `DEMO_PASSWORD`), never in the sheet.
 
 ## Test AI Lens end to end
 1. `/install` then `/setup` (once). Use base URL `http://localhost:8080`.

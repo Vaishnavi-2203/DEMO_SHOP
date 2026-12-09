@@ -1,7 +1,7 @@
 # Demo Shop Requirements
 
 ## REQ-1 Login
-- REQ-1.1 User logs in with username `demo` and password `Passw0rd!` and lands on the Products page.
+- REQ-1.1 User logs in with valid credentials (username and password) and lands on the Products page.
 - REQ-1.2 Invalid credentials show "Invalid username or password" and stay on the login page.
 - REQ-1.3 Unauthenticated access to Products, Cart or Checkout redirects to Login.
 - REQ-1.4 Logout returns the user to Login.

@@ -19,7 +19,7 @@ function updateBadge() { const b = $("cart-count"); if (b) b.textContent = cartC
 function login(e) {
   e.preventDefault();
   const u = $("username").value.trim(), p = $("password").value;
-  if (u === "demo" && p === "Passw0rd!") { set("user", u); location.href = "products.html"; }
+  if (u === "qa_tester01" && p === "Passw0rd!") { set("user", u); location.href = "products.html"; }
   else $("login-error").textContent = "Invalid username or password";
 }
 

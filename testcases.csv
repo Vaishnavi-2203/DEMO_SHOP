@@ -1,6 +1,6 @@
 TC ID,Title,Preconditions,Steps,Expected Result
-TC001,Valid login,User is on login page,"1. Enter username demo; 2. Enter password Passw0rd!; 3. Click Login",Products page is shown
-TC002,Invalid login,User is on login page,"1. Enter username demo; 2. Enter password wrong; 3. Click Login",Error 'Invalid username or password' is shown
+TC001,Valid login,User is on login page,"1. Enter the valid username; 2. Enter the valid password; 3. Click Login",Products page is shown
+TC002,Invalid login,User is on login page,"1. Enter the valid username; 2. Enter a wrong password; 3. Click Login",Error 'Invalid username or password' is shown
 TC003,Search product,Logged in on Products page,"1. Type 'lap' in search",Only Laptop is listed
 TC004,Search no match,Logged in on Products page,"1. Type 'zzz' in search",'No products found' is shown
 TC005,Add to cart,Logged in on Products page,"1. Click Add to cart on Laptop; 2. Click Add to cart on Laptop again",Cart count shows 2
