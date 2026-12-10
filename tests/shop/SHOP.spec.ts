@@ -47,4 +47,15 @@ test.describe('Demo shop', () => {
     await productsPage.openCart();
     await expect(cartPage.total).toHaveText('825');
   });
+
+  test('TC007 Remove item', async ({ productsPage, cartPage }) => {
+    // Precondition: cart has 1 Mouse
+    await productsPage.addToCart(products.Mouse);
+    // 1. Open Cart; 2. Click Remove
+    await productsPage.openCart();
+    await cartPage.removeItem(products.Mouse);
+    await expect(cartPage.emptyMessage).toBeVisible();
+    await expect(cartPage.emptyMessage).toHaveText('Your cart is empty');
+    await expect(cartPage.checkoutButton).toBeDisabled();
+  });
 });
