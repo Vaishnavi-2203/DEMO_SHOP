@@ -1,4 +1,5 @@
 import { test, expect } from '../../src/fixtures/test';
+import { products, td } from '../../src/data/test-data';
 import { credentials } from '../../src/support/credentials';
 
 test.describe('Demo shop', () => {
@@ -14,5 +15,14 @@ test.describe('Demo shop', () => {
     await loginPage.open();
     await loginPage.signIn(credentials.user(), `${credentials.password()}-wrong`);
     await expect(loginPage.error).toBeVisible();
+  });
+
+  test('TC003 Search product', async ({ productsPage }) => {
+    // 1. Type 'lap' in search
+    await productsPage.search(td.TC003.search);
+    await expect(productsPage.addButton(products.Laptop)).toBeVisible();
+    await expect(productsPage.addButton(products.Headphones)).toHaveCount(0);
+    await expect(productsPage.addButton(products.Keyboard)).toHaveCount(0);
+    await expect(productsPage.addButton(products.Mouse)).toHaveCount(0);
   });
 });
