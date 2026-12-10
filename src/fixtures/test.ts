@@ -1,5 +1,6 @@
 import { test as base } from '@playwright/test';
 import { LoginPage } from '../pages/login.page';
+import { CheckoutPage } from '../pages/checkout.page';
 import { CartPage } from '../pages/cart.page';
 import { ProductsPage } from '../pages/products.page';
 import { credentials } from '../support/credentials';
@@ -8,6 +9,7 @@ type Pages = {
   loginPage: LoginPage;
   productsPage: ProductsPage;
   cartPage: CartPage;
+  checkoutPage: CheckoutPage;
 };
 
 export const test = base.extend<Pages>({
@@ -22,6 +24,9 @@ export const test = base.extend<Pages>({
   },
   cartPage: async ({ page }, use) => {
     await use(new CartPage(page));
+  },
+  checkoutPage: async ({ page }, use) => {
+    await use(new CheckoutPage(page));
   },
 });
 

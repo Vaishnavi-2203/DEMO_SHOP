@@ -58,4 +58,16 @@ test.describe('Demo shop', () => {
     await expect(cartPage.emptyMessage).toHaveText('Your cart is empty');
     await expect(cartPage.checkoutButton).toBeDisabled();
   });
+
+  test('TC008 Checkout validation', async ({ productsPage, cartPage, checkoutPage }) => {
+    // Precondition: cart has 1 Keyboard
+    await productsPage.addToCart(products.Keyboard);
+    // 1. Open Checkout; 2. Click Place order with empty fields
+    await productsPage.openCart();
+    await cartPage.proceedToCheckout();
+    await checkoutPage.placeOrder();
+    await expect(checkoutPage.errors).toContainText('Name is required');
+    await expect(checkoutPage.errors).toContainText('Valid email is required');
+    await expect(checkoutPage.errors).toContainText('Address must be at least 10 characters');
+  });
 });
