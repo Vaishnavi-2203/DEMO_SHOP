@@ -38,4 +38,13 @@ test.describe('Demo shop', () => {
     await productsPage.addToCart(products.Laptop);
     await expect(productsPage.cartCount).toHaveText('2');
   });
+
+  test('TC006 Cart total', async ({ productsPage, cartPage }) => {
+    // Precondition: empty cart with 1 Laptop and 1 Mouse added
+    await productsPage.addToCart(products.Laptop);
+    await productsPage.addToCart(products.Mouse);
+    // 1. Open Cart
+    await productsPage.openCart();
+    await expect(cartPage.total).toHaveText('825');
+  });
 });
