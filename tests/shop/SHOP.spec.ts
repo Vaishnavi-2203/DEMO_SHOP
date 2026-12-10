@@ -25,4 +25,10 @@ test.describe('Demo shop', () => {
     await expect(productsPage.addButton(products.Keyboard)).toHaveCount(0);
     await expect(productsPage.addButton(products.Mouse)).toHaveCount(0);
   });
+
+  test('TC004 Search no match', async ({ productsPage }) => {
+    // 1. Type 'zzz' in search
+    await productsPage.search(td.TC004.search);
+    await expect(productsPage.noResults).toBeVisible();
+  });
 });
