@@ -31,4 +31,11 @@ test.describe('Demo shop', () => {
     await productsPage.search(td.TC004.search);
     await expect(productsPage.noResults).toBeVisible();
   });
+
+  test('TC005 Add to cart', async ({ productsPage }) => {
+    // 1. Click Add to cart on Laptop, then again
+    await productsPage.addToCart(products.Laptop);
+    await productsPage.addToCart(products.Laptop);
+    await expect(productsPage.cartCount).toHaveText('2');
+  });
 });
