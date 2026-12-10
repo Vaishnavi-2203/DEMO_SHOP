@@ -11,3 +11,12 @@ demo-shop-kb/
 
 # stray run output
 verdicts.jsonl
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+testcases-exploration-report.*

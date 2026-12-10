@@ -1,0 +1,23 @@
+{
+  "name": "demo-shop",
+  "version": "1.0.0",
+  "description": "```\r cd demo-shop\r python -m http.server 8080\r ```\r (or `npx serve -l 8080 .`). Open http://localhost:8080. Login credentials live in your local `.env` (`DEMO_USER`, `DEMO_PASSWORD`), never in the sheet.",
+  "main": "app.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vaishnavi-2203/DEMO_SHOP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vaishnavi-2203/DEMO_SHOP/issues"
+  },
+  "homepage": "https://github.com/Vaishnavi-2203/DEMO_SHOP#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
