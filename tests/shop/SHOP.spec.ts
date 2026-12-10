@@ -82,4 +82,12 @@ test.describe('Demo shop', () => {
     await expect(checkoutPage.confirmation).toContainText('Order placed!');
     await expect(checkoutPage.orderId).toHaveText(/^ORD-\d{4}$/);
   });
+
+  test('TC010 Auth guard', async ({ page, loginPage }) => {
+    // Precondition: user is logged out
+    // 1. Open cart.html directly
+    await page.goto('cart.html');
+    await expect(page).not.toHaveURL(/cart\.html/);
+    await expect(loginPage.loginButtonLocator).toBeVisible();
+  });
 });
