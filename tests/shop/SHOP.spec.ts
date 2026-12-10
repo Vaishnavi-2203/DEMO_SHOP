@@ -8,4 +8,11 @@ test.describe('Demo shop', () => {
     await loginPage.signIn(credentials.user(), credentials.password());
     await expect(page).toHaveTitle(/- Products$/);
   });
+
+  test('TC002 Invalid login', async ({ loginPage }) => {
+    // 1. Enter the valid username and a wrong password, click Login
+    await loginPage.open();
+    await loginPage.signIn(credentials.user(), `${credentials.password()}-wrong`);
+    await expect(loginPage.error).toBeVisible();
+  });
 });
