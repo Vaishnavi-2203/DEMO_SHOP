@@ -70,4 +70,16 @@ test.describe('Demo shop', () => {
     await expect(checkoutPage.errors).toContainText('Valid email is required');
     await expect(checkoutPage.errors).toContainText('Address must be at least 10 characters');
   });
+
+  test('TC009 Place order', async ({ productsPage, cartPage, checkoutPage }) => {
+    // Precondition: cart has 1 Keyboard
+    await productsPage.addToCart(products.Keyboard);
+    // 1. Open Checkout; 2-4. Enter name, email, address; 5. Click Place order
+    await productsPage.openCart();
+    await cartPage.proceedToCheckout();
+    await checkoutPage.fillDetails(td.TC009.name, td.TC009.email, td.TC009.address);
+    await checkoutPage.placeOrder();
+    await expect(checkoutPage.confirmation).toContainText('Order placed!');
+    await expect(checkoutPage.orderId).toHaveText(/^ORD-\d{4}$/);
+  });
 });
