@@ -18,6 +18,7 @@
   "homepage": "https://github.com/Vaishnavi-2203/DEMO_SHOP#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
   }
 }
