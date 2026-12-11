@@ -87,7 +87,7 @@ test.describe('Demo shop', () => {
     // Precondition: user is logged out
     // 1. Open cart.html directly
     await page.goto('cart.html');
-    await expect(page).not.toHaveURL(/cart\.html/);
+    await expect(page).not.toHaveURL(/\/cart(\.html)?(?:[?#]|$)/);
     await expect(loginPage.loginButtonLocator).toBeVisible();
   });
 });

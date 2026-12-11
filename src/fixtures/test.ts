@@ -19,7 +19,7 @@ export const test = base.extend<Pages>({
   productsPage: async ({ page, loginPage }, use) => {
     await loginPage.open();
     await loginPage.signIn(credentials.user(), credentials.password());
-    await page.waitForURL(/products\.html$/);
+    await page.waitForURL(/\/products(\.html)?$/);
     await use(new ProductsPage(page));
   },
   cartPage: async ({ page }, use) => {
